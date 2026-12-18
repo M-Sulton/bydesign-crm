@@ -1,0 +1,44 @@
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & credentials (never commit)
+.env
+.env.*
+!.env.example
+*.local.md
+CREDENTIALS*.md
+*.pem
+*.key
+id_rsa*
+askpass*
+
+# IDE & agent tool caches
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vite
+/.vscode
+/.zed
+/.hallmark/
+
+# Build & runtime artifacts
+/app
+/app.exe
+/bootstrap/ssr
+/node_modules
+/public/build
+/public/hot
+/storage/*.exe
+/storage/crm*
+/storage/*.sqlite
+/storage/*.sqlite-wal
+/storage/*.sqlite-shm
+/storage/floorplans/*
+!/storage/floorplans/.gitkeep
+/storage/logs/*
+/storage/framework/air
+/storage/framework/air-queue
+/storage/framework/sessions/*
+/storage/framework/cache/*

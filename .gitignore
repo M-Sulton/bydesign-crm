@@ -4,6 +4,7 @@ Thumbs.db
 
 # Environment & credentials (never commit)
 /credentials-crm/
+/credentials-crm.*
 .env
 .env.*
 !.env.example
